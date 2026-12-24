@@ -1,1 +1,6 @@
 * text=auto eol=lf
+
+# Highlight the Python strategy in GitHub language statistics.
+# The integrity engine still uses Node.js.
+/*.mjs linguist-detectable=false
+/mean_reversion/*.py linguist-detectable=true
