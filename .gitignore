@@ -1,0 +1,12 @@
+.venv/
+.runtime/
+__pycache__/
+*.py[cod]
+output/
+.env*
+node_modules/
+*.csv
+*.f64
+*.log
+.DS_Store
+.ruff_cache/

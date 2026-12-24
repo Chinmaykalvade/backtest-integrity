@@ -1,0 +1,4 @@
+[
+  { "kind": "audit", "path": "demo.ndjson", "tape": "reference.json" },
+  { "kind": "research", "path": "plan.json" }
+]
