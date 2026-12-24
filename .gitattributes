@@ -2,5 +2,5 @@
 
 # Highlight the Python strategy in GitHub language statistics.
 # The integrity engine still uses Node.js.
-/*.mjs linguist-detectable=false
-/mean_reversion/*.py linguist-detectable=true
+*.mjs -linguist-detectable
+mean_reversion/*.py linguist-detectable
